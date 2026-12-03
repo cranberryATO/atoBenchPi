@@ -2,40 +2,42 @@ This README file contains information on the contents of the meta-myuartapp laye
 
 Please see the corresponding sections below for details.
 
-Dependencies
-============
+# Dependencies
 
-  URI: <first dependency>
-  branch: <branch name>
+URI: <first dependency>
+branch: <branch name>
 
-  URI: <second dependency>
-  branch: <branch name>
+URI: <second dependency>
+branch: <branch name>
 
-  .
-  .
-  .
+.
+.
+.
 
-Patches
-=======
+# Patches
 
 Please submit any patches against the meta-myuartapp layer to the xxxx mailing list (xxxx@zzzz.org)
 and cc: the maintainer:
 
 Maintainer: XXX YYYYYY <xxx.yyyyyy@zzzzz.com>
 
-Table of Contents
-=================
-
-  I. Adding the meta-myuartapp layer to your build
- II. Misc
-
+# Table of Contents
 
 I. Adding the meta-myuartapp layer to your build
-=================================================
+II. Misc
+
+# I. Adding the meta-myuartapp layer to your build
 
 Run 'bitbake-layers add-layer meta-myuartapp'
 
-II. Misc
-========
+# II. Misc
 
 --- replace with specific information about the meta-myuartapp layer ---
+
+This layer provides the Raspberry Pi part of the atoBench project : a Raspberry Pi
+drives a Nucleo board that executes various hardware functions.
+
+The role of the Raspberry is to be the interface between the users and the STM32 board.
+The Pi will provide a server on the network, and serve a web app that will
+enable the users to drive the hardware of the Nucleo board through their web browser, without
+having to connect physically to the Nucleo board or to the Pi.

@@ -1,0 +1,5 @@
+#!/bin/sh
+
+# reset is achieved by driving GPIO 17 high for a fraction of a second.
+
+pinctrl set 17 op dh ; sleep 0.1 ; pinctrl set 17 op dl

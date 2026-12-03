@@ -1,4 +1,4 @@
 # CLAUDE.md
 
 - all code and comments to be written in English
-- don't change the code if I don't ask you to
+- This is a learning project, don't write code, I want to write the code myself to learn.
