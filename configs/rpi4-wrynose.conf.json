@@ -41,15 +41,15 @@
           "meta-yocto/meta-poky",
           "meta-raspberrypi"
         ],
-        "bb-layers-file-relative": ["../meta-myuartapp"],
+        "bb-layers-file-relative": ["../atobenchpi"],
         "oe-fragments": [
           "core/yocto/sstate-mirror-cdn",
-          "meta-myuartapp/serial-console",
-          "meta-myuartapp/uart3",
-          "meta-myuartapp/usb-boot",
-          "meta-myuartapp/wifi-firmware",
+          "atobenchpi/serial-console",
+          "atobenchpi/uart3",
+          "atobenchpi/usb-boot",
+          "atobenchpi/wifi-firmware",
           "core/yocto/root-login-with-empty-password",
-          "meta-myuartapp/gpios"
+          "atobenchpi/gpios"
         ],
         "oe-fragments-one-of": {
           "machine": {
